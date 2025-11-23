@@ -43,7 +43,7 @@ El frontend estará disponible en `http://localhost:3000`
 
 - **Java 17+**
 - **Maven 3.6+**
-- **MongoDB** (local o Atlas)
+- **MongoDB** (Atlas)
 - **Node.js 18+** y npm
 
 ---
