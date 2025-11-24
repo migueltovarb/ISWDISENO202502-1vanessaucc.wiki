@@ -158,17 +158,6 @@ jwt.expiration=86400000
 server.port=8080
 ```
 
----
-
-## 📝 Documentación Adicional
-
-- [ENDPOINTS_POSTMAN.md](ENDPOINTS_POSTMAN.md) - Documentación completa de la API
-- [FRONTEND_COMPLETO.md](FRONTEND_COMPLETO.md) - Detalles del frontend
-- [frontend/README.md](frontend/README.md) - Guía del frontend
-- [HELP.md](HELP.md) - Información de Spring Boot
-
----
-
 ## 🤝 Contribuir
 
 1. Clona el repositorio
